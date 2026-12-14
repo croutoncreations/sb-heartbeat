@@ -20,7 +20,7 @@ jobs:
     uses: ./.github/workflows/calendar-smoke.yml
 
   cloudflare-live:
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     environment: hosted-supabase-release
     permissions:
@@ -48,7 +48,7 @@ jobs:
           SB_HEARTBEAT_CLOUDFLARE_ANON_KEY: ${{ secrets.SB_HEARTBEAT_CLOUDFLARE_ANON_KEY }}
 
   hosted-supabase:
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     environment: hosted-supabase-release
     permissions:
       contents: read
