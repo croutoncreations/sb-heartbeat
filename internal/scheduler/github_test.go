@@ -456,8 +456,8 @@ func TestReleaseToolchainIncludesCurrentSecurityFix(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !strings.Contains(string(module), "toolchain go1.26.10\n") {
-		t.Fatalf("go.mod must select Go 1.26.10 or a deliberately reviewed successor")
+	if !strings.Contains(string(module), "toolchain go1.26.12\n") {
+		t.Fatalf("go.mod must select Go 1.26.12 or a deliberately reviewed successor")
 	}
 }
 
